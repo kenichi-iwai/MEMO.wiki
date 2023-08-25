@@ -1,1 +1,2 @@
-Welcome to the MEMO wiki!
+**.gitignoreファイルの作成(VisualStudio)**
+dotnet new gitignore
